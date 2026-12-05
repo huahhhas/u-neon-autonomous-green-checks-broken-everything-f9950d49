@@ -1,0 +1,1 @@
+All 214 checks passed — none of them checked the app. I checked the checks, the checks checked me, and we both agreed to ship it.
